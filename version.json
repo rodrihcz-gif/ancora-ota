@@ -1,7 +1,7 @@
 {
-  "version": "1.2.1",
-  "url": "https://rodrihcz-gif.github.io/ancora-ota/ancora-v1.2.1.zip",
-  "checksum": "f7e12da576181549b9876cb423826d643defdd3ff5e65f630f2d4e183644439b",
-  "notes": "v1.2.1: Interface ultra-limpa com sub-abas, AGORA no topo e apenas 'Remedio' em todo o app.",
-  "publishedAt": "2026-12-24T22:31:41.095Z"
+  "version": "1.2.2",
+  "url": "https://rodrihcz-gif.github.io/ancora-ota/ancora-v1.2.2.zip",
+  "checksum": "6ae85a760108f87fc310caf4f89d68d3c73e52efaa41d3928869aaa1728cff57",
+  "notes": "v1.2.2: Cofre Nativo de Dados + espelho em Documentos/Ancora para preservar 100% do historico em todas as atualizacoes.",
+  "publishedAt": "2026-12-24T22:39:22.505Z"
 }
