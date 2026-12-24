@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "url": "https://rodrihcz-gif.github.io/ancora-ota/ancora-v1.2.0.zip",
-  "checksum": "bc4252bb202b611e6ad7a00baa8dc1fa4f440be0c5fcbbb236678224c96445f5",
-  "notes": "v1.2.0: Remedio a noite + Protocolo Circadiano TDAH assertivo + A2 (Grafico Sono) + A3 (Timer/Agora enxuta) + A4 (SOS inteligente) + B7 (Widget) + B8 (Despertar em segundo plano).",
-  "publishedAt": "2026-12-24T22:15:56.691Z"
+  "version": "1.2.1",
+  "url": "https://rodrihcz-gif.github.io/ancora-ota/ancora-v1.2.1.zip",
+  "checksum": "f7e12da576181549b9876cb423826d643defdd3ff5e65f630f2d4e183644439b",
+  "notes": "v1.2.1: Interface ultra-limpa com sub-abas, AGORA no topo e apenas 'Remedio' em todo o app.",
+  "publishedAt": "2026-12-24T22:31:41.095Z"
 }
