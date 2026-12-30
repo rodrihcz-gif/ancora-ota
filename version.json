@@ -1,7 +1,7 @@
 {
-  "version": "1.3.2",
-  "url": "https://rodrihcz-gif.github.io/ancora-ota/ancora-v1.3.2.zip",
-  "checksum": "29d6ed666b86139af36f8ba1821a4cb04835dfb7ec5ee4f703430eaaa4e327fb",
-  "notes": "v1.3.2: Tarefas leves da casa por dia da semana (lixo Dom/Ter/Qui) + Brisa na casa (limpeza livre espacada).",
-  "publishedAt": "2026-12-30T22:51:08.606Z"
+  "version": "1.3.3",
+  "url": "https://rodrihcz-gif.github.io/ancora-ota/ancora-v1.3.3.zip",
+  "checksum": "c995967012df90fb45d536e6f41f0b9414979577ef0aa7ec5cdff10e30ec90ba",
+  "notes": "v1.3.3: Luz natural 5 min ao acordar (com timer) + Japamala semanal toda quarta-feira (editavel).",
+  "publishedAt": "2026-12-30T23:03:41.118Z"
 }
