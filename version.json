@@ -1,7 +1,7 @@
 {
-  "version": "1.3.6",
-  "url": "https://rodrihcz-gif.github.io/ancora-ota/ancora-v1.3.6.zip",
-  "checksum": "09022d9b17b88b47807d728567bf15338c1a9f893ad717332e465f1a2b575ae6",
-  "notes": "v1.3.6: Remocao temporaria da etapa de treino com pesos + calorias simplificadas em 1 toque (+250/+500/+750).",
-  "publishedAt": "2026-12-31T01:29:43.041Z"
+  "version": "1.3.7",
+  "url": "https://rodrihcz-gif.github.io/ancora-ota/ancora-v1.3.7.zip",
+  "checksum": "d5cdcc0739440da4b8ff0215d3fb3e898eb942cb6f745206c1c5c6da71906594",
+  "notes": "v1.3.7: 1 hora sem tela como meta do dia (abre popup de duracao e som ambiente) + Reset 2m concentrado no SOS.",
+  "publishedAt": "2026-12-31T02:13:49.596Z"
 }
