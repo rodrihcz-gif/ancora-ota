@@ -1,7 +1,7 @@
 {
-  "version": "1.3.5",
-  "url": "https://rodrihcz-gif.github.io/ancora-ota/ancora-v1.3.5.zip",
-  "checksum": "e785824f42ebed58ba8968d51a11c0ace3a0c988e40e081f7421033eaca8790e",
-  "notes": "v1.3.5: Meta semanal da Rodinha Abdominal (200/sem), 3 dias aleatorios sorteados e cobranca inteligente no sabado.",
-  "publishedAt": "2026-12-31T01:21:37.178Z"
+  "version": "1.3.6",
+  "url": "https://rodrihcz-gif.github.io/ancora-ota/ancora-v1.3.6.zip",
+  "checksum": "09022d9b17b88b47807d728567bf15338c1a9f893ad717332e465f1a2b575ae6",
+  "notes": "v1.3.6: Remocao temporaria da etapa de treino com pesos + calorias simplificadas em 1 toque (+250/+500/+750).",
+  "publishedAt": "2026-12-31T01:29:43.041Z"
 }
